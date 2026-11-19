@@ -12,7 +12,7 @@ title: "Seminars"
 
 [Seminari di statistica e probabilità](https://sites.google.com/uniroma1.it/statprob/home), Department of Statistical Sciences, Sapienza University of Rome · November
 
-[Slides](/slides/rmarkdown-quarto/){target="_blank"} · [Source (.qmd)](/slides/rmarkdown-quarto/seminario.qmd)
+[Slides](https://andyvaia.github.io/slides-archive/rmarkdown-quarto/){target="_blank"} · [Source (.qmd)](https://github.com/andyvaia/slides-archive/tree/main/rmarkdown-quarto)
 :::
 
 ::: {.entry}
