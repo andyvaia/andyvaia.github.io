@@ -51,3 +51,8 @@ format:
     css: styles.css
     toc: false
     page-layout: full
+    # Ownership proof for Google Search Console, needed to appeal the Safe Browsing
+    # flag on andyvaia.github.io. Keep it: removing it un-verifies the property.
+    include-in-header:
+      text: |
+        <meta name="google-site-verification" content="XXzT7IzsfDo42yTnVUC7r2tRYaAJQqaDoH6u8V8e-18">
